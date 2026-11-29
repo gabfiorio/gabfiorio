@@ -4,11 +4,11 @@
 
 ### Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia, desenvolvimento de software e criação de soluções digitais.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e atualmente atuo como **Assistente de Programação**, sendo responsável pelo desenvolvimento front-end dos sistemas e aplicações da empresa onde trabalho.
 
-Meu foco está no **desenvolvimento Full Stack**, especialmente na construção de aplicações web, interfaces modernas e sistemas que transformam ideias em soluções funcionais.
+Minha atuação envolve a criação e evolução de interfaces, implementação de funcionalidades e desenvolvimento de experiências digitais, buscando sempre unir usabilidade, organização e qualidade de código.
 
-Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que contribuam para minha evolução profissional.
+Tenho interesse em desenvolvimento **Full Stack** e estou constantemente aprimorando meus conhecimentos em tecnologias front-end, back-end, banco de dados e engenharia de dados.
 
 ### Tecnologias e ferramentas
 
