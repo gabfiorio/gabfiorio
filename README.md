@@ -4,27 +4,31 @@
 
 ### Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e entusiasta da tecnologia, desenvolvimento de software e criação de soluções digitais.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia, desenvolvimento de software e criação de soluções digitais.
 
-Tenho interesse em desenvolvimento **Full Stack**, com foco na construção de aplicações web, interfaces intuitivas e sistemas que resolvam problemas reais.
+Meu foco está no **desenvolvimento Full Stack**, especialmente na construção de aplicações web, interfaces modernas e sistemas que transformam ideias em soluções funcionais.
 
-Atualmente, estou aprofundando meus conhecimentos em desenvolvimento front-end, back-end, banco de dados e engenharia de dados.
+Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que contribuam para minha evolução profissional.
 
 ### Tecnologias e ferramentas
 
-**Desenvolvimento**
- 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,python,fastapi" />
+**Desenvolvimento Full Stack**
 
-**Banco de dados e ferramentas**
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,express" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,docker,linux" />
+**Banco de dados e engenharia de dados**
+
+<img src="https://skillicons.dev/icons?i=python,postgres,mysql" />
+
+**Ferramentas e ambiente de desenvolvimento**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux" />
 
 ### Projetos em destaque
 
 | Projeto | Descrição |
 |---|---|
-| [AdventureWorks Data Warehouse](https://github.com/gabfiorio/adventureworks-data-warehouse) | Projeto de Data Warehouse com modelagem multidimensional, ETL e Apache Airflow. |
+| [AdventureWorks Data Warehouse](https://github.com/gabfiorio/adventureworks-data-warehouse) | Construção de um Data Warehouse com modelagem multidimensional, processos ETL e Apache Airflow. |
 | [VigiMar ES](https://github.com/gabfiorio/VigMar) | Plataforma para centralização e visualização de informações sobre a balneabilidade das praias do Espírito Santo. |
 | [Bookfly](https://github.com/gabfiorio/Bookfly) | Plataforma para organização de leituras, acompanhamento de livros e criação de listas pessoais. |
 
